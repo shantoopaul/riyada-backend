@@ -51,5 +51,6 @@ orderSchema.index({ createdAt: -1 });
 orderSchema.index({ contactNumber: 1 });
 orderSchema.index({ name: 1 });
 orderSchema.index({ submissionId: 1 });
+orderSchema.index({ employeeMail: 1, createdAt: -1 });
 
 export const Order = model<IOrder>("Order", orderSchema);
